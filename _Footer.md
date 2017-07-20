@@ -1,0 +1,1 @@
+Maintained by DevotedMC -- join us on play.devotedmc.com!
